@@ -1,0 +1,1 @@
+The Enrichment Panel is added to the Table Panel for each network. Click on the refresh icon to retrieve the latest enrichment result on your current network. We should open the Settings Panel
