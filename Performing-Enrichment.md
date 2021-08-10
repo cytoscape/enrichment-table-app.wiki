@@ -1,4 +1,4 @@
-The **Enrichment Panel** is added to the Table Panel for each network. 
+The **Enrichment Panel** is added to the list of Table Panels for each network. 
 
 The default parameter values for any network that does not have the properties stored in it are as follows:
 1. organism: Homo Sapiens
