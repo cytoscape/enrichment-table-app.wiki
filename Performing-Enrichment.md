@@ -11,8 +11,9 @@ The user must follow the following steps:
 1. We should open the [Settings Panel](https://github.com/cytoscape/enrichment-table-app/wiki/Settings-Panel) to configure parameters to non-default values. 
 
 2. Once the nodes are selected you should run the enrichment analysis tool by clicking on the refresh button. [For understanding how the queries are configured look at the next section] This repopulates the table to store updated values. If no nodes are to be selected, you can still run the query according to the protocol defined below.
-![Enrichment Panel](https://github.com/cytoscape/enrichment-table-app/blob/main/docs/step%3D1.png)
+![Empty Enrichment Panel](https://github.com/cytoscape/enrichment-table-app/blob/main/docs/step%3D0.png)
 3. The table is populated with the relevant data output for the user to use. 
+![Enrichment Panel](https://github.com/cytoscape/enrichment-table-app/blob/main/docs/step%3D1.png)
 4. This data can also be exported.
  
 
