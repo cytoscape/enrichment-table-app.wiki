@@ -2,8 +2,8 @@ Welcome to the enrichment-table-app wiki!
 
 This series of tutorials would serve as documentation of how to use the gene enrichment app plugin. 
 Please refer to the documents in the following order:
-1. [Performing Enrichment](https://github.com/cytoscape/enrichment-table-app/wiki/Performing-Enrichment)
+1. [Performing Enrichment](Performing-Enrichment)
 2. [Settings Panel](Settings-Panel)
-3. [Understanding Enrichment Results Table and Exporting Results](https://github.com/cytoscape/enrichment-table-app/wiki/Understanding-Enrichment-Results-Table-and-Exporting-Results)
+3. [Understanding Enrichment Results Table and Exporting Results](Understanding-Enrichment-Results-Table-and-Exporting-Results)
 
 If you face any issues using the app, feel free to [file a bug](https://github.com/cytoscape/enrichment-table-app/issues) with the detailed reproduction steps.
