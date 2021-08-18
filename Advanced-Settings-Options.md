@@ -9,5 +9,5 @@ By default, the enrichment is performed with the following parameters:
  
 You can **change the parameter values before running a query in the Settings Panel**. To **save the parameters**, you should **click on OK**. 
 
-### **Note**
+**Note**
 To **read more about the parameters** go to the [gProfiler API documentation](https://biit.cs.ut.ee/gprofiler/page/apis)
